@@ -1,0 +1,35 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Visual Studio / Rider
+.idea/
+.vs/
+*.unityproj
+*.booproj
+*.pidb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS generated
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# AssetBundle output (built locally, don't version)
+# Assets/StreamingAssets/*
+
+# Memory / conversation artifacts (keep out of git)
+**/memory/
+.claude/
